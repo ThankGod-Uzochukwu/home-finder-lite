@@ -20,7 +20,7 @@ const Index = () => {
   const [searchQuery, setSearchQuery] = useState("");
   const [favorites, setFavorites] = useState<Set<number>>(() => {
     try {
-      const stored = localStorage.getItem("rentscape-favorites");
+      const stored = localStorage.getItem("RentSave-favorites");
       return stored ? new Set(JSON.parse(stored)) : new Set();
     } catch { return new Set(); }
   });
@@ -31,7 +31,7 @@ const Index = () => {
       const next = new Set(prev);
       if (next.has(id)) next.delete(id);
       else next.add(id);
-      localStorage.setItem("rentscape-favorites", JSON.stringify([...next]));
+      localStorage.setItem("RentSave-favorites", JSON.stringify([...next]));
       return next;
     });
   }, []);
@@ -67,7 +67,7 @@ const Index = () => {
               <Home className="w-5 h-5 text-primary-foreground" />
             </div>
             <div>
-              <h1 className="text-xl font-bold leading-tight">RentScape</h1>
+              <h1 className="text-xl font-bold leading-tight">RentSave</h1>
               <p className="text-xs text-muted-foreground">Find your next home</p>
             </div>
           </div>

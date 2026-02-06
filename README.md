@@ -1,10 +1,10 @@
-# RentScape - Home Finder Lite
+# RentSave - Home Finder Lite
 
 A modern, lightweight property rental application built with React and TypeScript.
 
 ## About the App
 
-RentScape helps users discover and favorite rental properties with an intuitive, responsive interface. The app features 32 diverse properties across multiple locations with real-time search, filtering by location and price, and persistent favorites using localStorage.
+RentSave helps users discover and favorite rental properties with an intuitive, responsive interface. The app features 32 diverse properties across multiple locations with real-time search, filtering by location and price, and persistent favorites using localStorage.
 
 **Key Design Decisions:**
 - **Performance First**: useMemo and useCallback hooks prevent unnecessary re-renders during filtering and search
